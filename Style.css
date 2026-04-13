@@ -1,0 +1,140 @@
+/* General Styles */
+* { 
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box; 
+    font-family: 'Hind Siliguri', sans-serif; 
+    scroll-behavior: smooth; 
+}
+body { line-height: 1.6; color: #333; background-color: #f4f6f9; padding-bottom: 60px; }
+.container { width: 90%; max-width: 1200px; margin: 0 auto; padding: 40px 0; }
+.text-center { text-align: center; }
+.justify-text { text-align: justify; text-justify: inter-word; }
+.golden-underline { height: 3px; width: 60px; background-color: #d4a017; margin: 10px auto 40px auto; }
+.highlight { color: #cc3333; }
+
+/* Top Banner */
+.top-banner { background-color: #00189e; color: #fff; text-align: center; padding: 10px 0; font-size: 15px; position: sticky; top: 0; z-index: 100; font-weight: 600;}
+.top-banner span { color: #d4a017; font-size: 17px; margin: 0 3px;}
+
+/* Hero Section with Uploaded Image and Heavy Navy Overlay */
+.hero-section { 
+    background: linear-gradient(rgba(11, 28, 58, 0.92), rgba(11, 28, 58, 0.92)), url('https://www.baidarcenter.org/en/wp-content/uploads/2021/04/928783y-780x470.jpg') center/cover; 
+    color: #fff; 
+    padding: 80px 0; 
+}
+.hero-container { display: flex; flex-direction: column; align-items: center; gap: 40px; }
+.hero-content { text-align: center; }
+
+/* Left Side Underline Fix */
+.hero-underline {
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 20px;
+}
+
+.hero-content h1 { font-size: 34px; margin-bottom: 15px; line-height: 1.4; font-weight: 700;}
+.hero-content p { font-size: 17px; margin-bottom: 30px; opacity: 0.9; }
+
+/* Buttons */
+.details-buttons { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+.detail-btn { 
+    border: 1px solid #6b8cbd; 
+    background-color: transparent; 
+    color: #fff;
+    padding: 10px 22px; 
+    border-radius: 50px; 
+    font-size: 16px; 
+    display: flex; 
+    align-items: center; 
+    gap: 8px; 
+    font-weight: 500;
+}
+
+/* Form Card */
+.hero-form { width: 100%; max-width: 500px; }
+.form-card { background: #fff; padding: 30px; border-radius: 12px; border: 3px solid #d4a017; color: #333; text-align: center;}
+.form-card h2 { color: #0b1c3a; margin-bottom: 5px; font-size: 24px; font-weight: 700;}
+.form-card .subtitle { font-size: 14px; color: #777; margin-bottom: 20px; }
+.form-group { text-align: left; margin-bottom: 15px; }
+.form-group label { display: block; margin-bottom: 5px; font-weight: 600; font-size: 15px; }
+.form-group input { width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 5px; background: #f8fafc; font-size: 15px; }
+.submit-btn { width: 100%; padding: 15px; background: #d4a017; color: #fff; border: none; border-radius: 5px; font-size: 18px; font-weight: 700; cursor: pointer; transition: 0.3s; margin-top: 10px;}
+.submit-btn:hover { background: #bf9014; }
+
+/* Problems Section */
+.problems-section { background-color: #fff; }
+.problems-grid { display: grid; grid-template-columns: 1fr; gap: 30px; }
+.problem-card { padding: 40px; border-radius: 12px; }
+.card-1 { background: #ffebeb; border: 1px solid #fbd5d5; }
+.card-2 { background: #fff9e6; border: 1px solid #fbeeb5; }
+.problem-icon-border { width: 60px; height: 60px; border-radius: 50%; display: flex; justify-content: center; align-items: center; color: white; font-size: 24px; margin-bottom: 20px;}
+.card-1 .problem-icon-border { background: #cc3333; }
+.card-2 .problem-icon-border { background: #f48024; }
+.problem-card h3 { color: #333; margin-bottom: 15px; font-weight: 700; font-size: 22px;}
+.problem-list { list-style: none; margin-top: 10px; text-align: left;}
+.problem-list li { margin-bottom: 10px; display: flex; gap: 10px; font-size: 16px; }
+.warning-icon { color: #cc3333; }
+.warning-icon-yellow { color: #f48024; }
+
+/* Solutions Section */
+.solution-section { background: #eef2f7; }
+.solutions-grid { display: grid; grid-template-columns: 1fr; gap: 20px; }
+.solution-card { background: #fff; padding: 25px; border-radius: 8px; display: flex; align-items: flex-start; gap: 15px; border-left: 4px solid #0b1c3a; box-shadow: 0 4px 6px rgba(0,0,0,0.05);}
+.check-icon { color: #0b1c3a; font-size: 24px; margin-top: 3px;}
+.solution-card p { font-size: 16px; }
+
+/* Audience Section */
+.audience-grid { display: grid; grid-template-columns: 1fr; gap: 30px; }
+.audience-card { background: #fff; padding: 30px; border-radius: 12px; box-shadow: 0 4px 10px rgba(0,0,0,0.05); }
+.audience-card h3 { font-size: 20px; font-weight: 600; }
+.navy-underline { height: 2px; width: 100%; background: #0b1c3a; margin: 15px 0; }
+.red-underline { height: 2px; width: 100%; background: #cc3333; margin: 15px 0; }
+.audience-list { list-style: none; }
+.audience-list li { margin-bottom: 15px; display: flex; gap: 10px; font-size: 16px; }
+.check-icon-navy { color: #0b1c3a; }
+.times-icon-red { color: #cc3333; }
+
+/* Speaker & Host Section */
+.speaker-grid { display: grid; grid-template-columns: 1fr; gap: 30px; }
+.speaker-card { background: #fff; padding: 40px; border-radius: 12px; text-align: center; box-shadow: 0 5px 15px rgba(0,0,0,0.05);}
+.speaker-image-container { width: 150px; height: 150px; margin: 0 auto 20px; border-radius: 50%; border: 4px solid #d4a017; overflow: hidden; background-color: #fff;}
+.speaker-image { width: 100%; height: 100%; object-fit: cover; }
+.logo-fit { object-fit: contain; padding: 15px; } /* লোগো যেন না কাটে */
+.speaker-card h3 { font-size: 26px; font-weight: 700; }
+.designation { color: #d4a017; font-weight: 600; margin-bottom: 20px; font-size: 16px; }
+.description { font-size: 16px; text-align: justify; line-height: 1.8;}
+
+/* Final CTA Section */
+.final-cta-section { background: #0b1c3a; color: #fff; text-align: center; padding: 60px 0; }
+.cta-card .pill-badge { background-color: transparent; border: 1px solid #d4a017; padding: 8px 20px; border-radius: 50px; font-size: 14px; color: #d4a017; margin-bottom: 25px; display: inline-block; }
+.main-offer { font-size: 40px; color: #d4a017; font-weight: 700; margin-bottom: 20px; }
+.book-now-btn { padding: 15px 40px; background: #d4a017; color: #fff; border: none; border-radius: 5px; font-size: 20px; font-weight: 700; cursor: pointer; margin-bottom: 15px; }
+.regular-price { font-size: 18px; margin-bottom: 10px; }
+
+/* Mobile Sticky Footer */
+.mobile-sticky-footer { position: fixed; bottom: 0; left: 0; width: 100%; background: #0b1c3a; padding: 10px; box-shadow: 0 -2px 10px rgba(0,0,0,0.2); z-index: 99; text-align: center; }
+.sticky-btn { width: 100%; max-width: 400px; background: #d4a017; color: #fff; padding: 15px; border: none; border-radius: 8px; font-size: 18px; font-weight: 700; cursor: pointer; }
+
+/* Modal Styles */
+.modal-overlay { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0, 0, 0, 0.7); z-index: 1000; justify-content: center; align-items: center; }
+.modal-content { background: #fff; padding: 40px 30px; border-radius: 12px; text-align: center; max-width: 450px; width: 90%; }
+.modal-icon { font-size: 60px; color: #25D366; margin-bottom: 15px; }
+.modal-content h2 { color: #333; margin-bottom: 10px; font-weight: 700; font-size: 24px; }
+.modal-subtext { color: #666; font-size: 15px; margin-bottom: 25px; }
+.whatsapp-btn { display: inline-block; background: #00189e; color: #fff; padding: 12px 20px; border-radius: 5px; text-decoration: none; font-weight: 700; margin-bottom: 15px; width: 100%; font-size: 16px; }
+
+/* PC Responsive Styles */
+@media (min-width: 768px) {
+    body { padding-bottom: 0; } 
+    .mobile-sticky-footer { display: none; } 
+    .hero-container { flex-direction: row; justify-content: space-between; text-align: left; }
+    .hero-content { text-align: left; max-width: 50%; }
+    .hero-underline { margin-left: 0; margin-right: auto; }
+    .details-buttons { justify-content: flex-start; }
+    .problems-grid { grid-template-columns: 1fr 1fr; }
+    .solutions-grid { grid-template-columns: 1fr 1fr; }
+    .audience-grid { grid-template-columns: 1fr 1fr; }
+    .speaker-grid { grid-template-columns: 1fr 1fr; } /* Desktop-এ পাশাপাশি বসবে */
+    .main-offer { font-size: 50px; }
+}
